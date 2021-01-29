@@ -1,3 +1,5 @@
+All assets should be relatively low poly as their designs are meant to give a cartoony/stylized feel. 
+
 # Characters
 The characters will be done in 2D, to differentiate the environment with their hard outlines.
 
