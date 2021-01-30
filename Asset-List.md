@@ -8,8 +8,13 @@ A cute pink alien.
 The alien will contrast the background.
 
 **Animation**
+(Player)
 * Idle
-* Hurt/Cying
+* Hurt/Crying
+
+(Arm)
+* Idle
+* Grab/Attack
 
 ### Enemy 1
 Stationary Blob
