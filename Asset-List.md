@@ -4,19 +4,18 @@ All assets should be relatively low poly as their designs are meant to give a ca
 The characters will be done in 2D, to differentiate the environment with their hard outlines.
 
 ### Player
-**Appearance**
-
-The player will contrast the background, with a light shade.
+A cute pink alien.
+The alien will contrast the background.
 
 **Animation**
 
 ### Enemy 1
-**Appearance**
+Stationary Blob
 
 **Animation**
 
 ### Enemy 2
-**Appearance**
+Mutant Sewer Crabrat
 
 **Animation**
 
@@ -26,13 +25,17 @@ The scene will have a monochrome background; pastel blue/green at the surface an
 
 ### Bathroom
 * Mirror
-* Bathtub
+* Shower
 * Shower drape
 * Toilet
 * Sink
-* Toiletries (toothpaste, toothbrush, soap...)
+* Toiletries (toothpaste, toothbrush...)
 * Door
 * Window
 * Ceiling Light
 
 ### Drain Pipes
+
+* Pipes
+* Moveable blocks
+* Sludge and/or dripping acid
