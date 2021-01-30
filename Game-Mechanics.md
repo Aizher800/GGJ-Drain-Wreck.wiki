@@ -1,0 +1,17 @@
+# Game Mechanics
+## Player
+The play controls the arm of their alien that is reaching down a drain pipe. 
+Player movement is limited to the following:
+* they can't overlap a path they've already followed. ie. no overlapping their own arm
+* the arm has a max speed
+* the arm takes damage when in contact with an enemy
+
+## Enemies
+There is a maximum of 2 enemy types in the game. They are:
+* a stationary blob
+* a moving mutant swear crabrat
+
+## Obstacles
+There is a maximum of 2 obstacle types in the game. They are:
+* moveable blocks
+* dripping acid
