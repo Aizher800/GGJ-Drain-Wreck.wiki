@@ -14,6 +14,10 @@ On grabbing the key:
 * the alien will have the 'smiling' expression
 * a positive sfx will play
 
+Navigation:
+* the hand will have a light attached to it, with a radius of 2 metres
+* using a barn door/alpha texture we can add a 'foggy' effect to the camera (if time permits)
+
 ## Enemies
 There is a maximum of 2 enemy types in the game. They are:
 * a stationary blob
