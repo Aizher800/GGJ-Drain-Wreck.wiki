@@ -31,5 +31,7 @@ The key mechanics are:
 
 ## Key Bindings
 hold spacebar = grab/release
+
 shift = recoils hand
+
 was keys = movement
