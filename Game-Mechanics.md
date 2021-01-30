@@ -3,7 +3,7 @@
 The play controls the arm of their alien that is reaching down a drain pipe. 
 Player movement is limited to the following:
 * they can't overlap a path they've already followed. ie. no overlapping their own arm
-* the arm has a max speed
+* the arm has a max speed and length
 * the arm takes damage when in contact with an enemy
 
 ## Enemies
@@ -21,4 +21,7 @@ The goal of the game is to retrieve the lost object. We are using keys.
 The key mechanics are:
 * can be grabbed by the 'hand'
 
-
+## Key Bindings
+hold spacebar = grab/release
+shift = recoils hand
+was keys = movement
