@@ -6,6 +6,7 @@ The characters will be done in 2D, to differentiate the environment with their h
 ### Player
 A cute pink alien.
 The alien will contrast the background.
+The player controls the arm and grabbing 'hand' of the alien.
 
 **Animation**
 (Player)
