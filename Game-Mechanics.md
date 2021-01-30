@@ -6,6 +6,14 @@ Player movement is limited to the following:
 * the arm has a max speed and length
 * the arm takes damage when in contact with an enemy
 
+When hurt by enemies:
+* the alien will have the 'hurt' expression
+* the hand will flash red
+
+On grabbing the key:
+* the alien will have the 'smiling' expression
+* a positive sfx will play
+
 ## Enemies
 There is a maximum of 2 enemy types in the game. They are:
 * a stationary blob
