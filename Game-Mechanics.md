@@ -15,3 +15,10 @@ There is a maximum of 2 enemy types in the game. They are:
 There is a maximum of 2 obstacle types in the game. They are:
 * moveable blocks
 * dripping acid
+
+## Objects
+The goal of the game is to retrieve the lost object. We are using keys.
+The key mechanics are:
+* can be grabbed by the 'hand'
+
+
