@@ -24,7 +24,6 @@ Stationary Blob
 
 **Animation**
 * Idle
-* Hurt
 
 ### Enemy 2
 Mutant Sewer Crabrat
@@ -57,4 +56,4 @@ The scene will have a monochrome background; pastel blue/green at the surface an
 
 * Pipes
 * Moveable blocks
-* Sludge and/or dripping acid
+* Dripping acid
