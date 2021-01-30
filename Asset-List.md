@@ -8,17 +8,25 @@ A cute pink alien.
 The alien will contrast the background.
 
 **Animation**
+* Idle
+* Hurt/Cying
 
 ### Enemy 1
 Stationary Blob
 
 **Animation**
+* Idle
+* Hurt
+* Attack
 
 ### Enemy 2
 Mutant Sewer Crabrat
 
 **Animation**
-
+* Idle
+* Move
+* Hurt
+* Attack
 
 ## Environment
 The scene will have a monochrome background; pastel blue/green at the surface and becomes darker down through the drain in a different shade (blue/purple/green). They will be done in 3D and have flat shading so that it doesn't look out of place with the 2D characters.
