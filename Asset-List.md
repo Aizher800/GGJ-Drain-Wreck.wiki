@@ -30,7 +30,6 @@ Mutant Sewer Crabrat
 **Animation**
 * Idle
 * Move
-* Hurt
 * Attack
 
 ## Environment
