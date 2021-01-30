@@ -9,9 +9,11 @@ The alien will contrast the background.
 The player controls the arm and grabbing 'hand' of the alien.
 
 **Animation**
+
 (Player)
 * Idle
-* Hurt/Crying
+* Hurt
+* Victory
 
 (Arm)
 * Idle
@@ -45,7 +47,12 @@ The scene will have a monochrome background; pastel blue/green at the surface an
 * Toiletries (toothpaste, toothbrush...)
 * Door
 * Window
-* Ceiling Light
+* Bin
+* Laundry Basket
+* Drain
+* Rug
+* Towel Rack
+
 
 ### Drain Pipes
 
