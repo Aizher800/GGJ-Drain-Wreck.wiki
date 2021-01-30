@@ -34,7 +34,7 @@ Mutant Sewer Crabrat
 * Attack
 
 ## Environment
-The scene will have a monochrome background; pastel blue/green at the surface and becomes darker down through the drain in a different shade (blue/purple/green).
+The scene will have a monochrome background; pastel blue/green at the surface and becomes darker down through the drain in a different shade (blue/purple/green). The background will be in 3D while the characters and interactable objects are 2D.
 
 ### Bathroom
 * Mirror
