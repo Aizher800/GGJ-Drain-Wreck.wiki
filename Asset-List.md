@@ -25,7 +25,6 @@ Stationary Blob
 **Animation**
 * Idle
 * Hurt
-* Attack
 
 ### Enemy 2
 Mutant Sewer Crabrat
