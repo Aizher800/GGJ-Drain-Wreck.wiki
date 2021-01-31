@@ -29,7 +29,7 @@ There is a maximum of 2 obstacle types in the game. They are:
 * dripping acid
 
 ## Objects
-The goal of the game is to retrieve the lost object. We are using keys.
+The goal of the game is to retrieve the lost object. We are using keys.The alien has lost their bathroom key and has become trapped in the bathroom. To get out they must navigate the labyrinth of pipework to retrieve the key.
 The key mechanics are:
 * can be grabbed by the 'hand'
 
